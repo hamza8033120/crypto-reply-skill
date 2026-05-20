@@ -1,0 +1,6 @@
+README.md
+# Crypto Reply Generator
+
+Purpose:
+Generate crypto replies using AI.
+Commit
